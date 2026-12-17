@@ -1,0 +1,90 @@
+:root{
+    --yellow: rgb(214,195,48);
+    --main: rgb(27,21,64);
+    --acc: rgb(187,38,193);
+}
+
+body{    
+    font-family: "Montserrat", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.header-custom{
+    background-image: url(./media/bg-1.jpg);
+}
+
+.btn-custom{
+    border: 1px solid var(--yellow);
+    background-color: transparent;
+    color: var(--yellow);
+}
+
+.btn-custom:hover{
+    background-color: var(--yellow);
+    color: black;
+    transition: 0.5s;
+}
+
+.bi-calendar-week{
+    color: var(--yellow);
+}
+
+.data{
+    font-weight: 700;
+}
+
+.section1-custom{
+    background-color: var(--main);
+}
+
+.section2-custom{
+    background-image: url(./media/bg-2.jpg);
+    min-height: 70vh;
+}
+
+.calendar-form{
+    font-size: 50px;
+    margin-right: 20px;
+    background-color: var(--yellow);
+    border-radius: 50%;
+    padding: 10px 20px;
+    color: white;
+}
+
+.form-custom{
+    background-color: var(--main);
+    padding: 70px 20px;
+    top: 100px;
+}
+
+input{
+    background-color: var(--main);
+    border: none;
+    border-bottom: 1px solid var(--acc);
+}
+
+.btn1-custom{
+    background-color: var(--yellow);
+    width: 100%;
+}
+
+.btn1-custom:hover{
+    background-color: var(--main);
+    border-color: var(--yellow);
+}
+
+.h2-custom{
+    color: var(--yellow);
+}
+
+.section3-custom{
+    background-color: rgb(15, 12, 39);
+    padding: 100px 20px;
+}
+
+.section4-custom{
+    background-image: url(./media/bg-3.jpg);
+    background-size: cover;
+    background-position: center;
+}
